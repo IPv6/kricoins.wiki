@@ -3,7 +3,6 @@ Welcome to the kricoins wiki!
 KriCoins is the first crypto-currency coin based on proof-of-prediction scheme with infinite (but uniformly distributed over time and miners) emission
 Kri is short name of "Kristallum"
 Written in Java, supports javascript scripting (including redeem scripts)
-[Vocabular]
 
 ***
 - proof-of-prediction. используется история правок википедии, рисентчанжес апи/патруль. дает гарантию что блок не был сгенерен раньше срока
