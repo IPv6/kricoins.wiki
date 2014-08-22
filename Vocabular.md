@@ -14,3 +14,4 @@ Borrowed from Bitcoins and NXT heavily
 - miners, heavy miner, micro miner
 - mining, locked loot, lootLockTime
 - block miningLoot value
+- timeHashResolution
