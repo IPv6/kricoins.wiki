@@ -13,3 +13,4 @@ Borrowed from Bitcoins and NXT heavily
 - merkleRoot
 - miners, heavy miner, micro miner
 - mining, locked loot, lootLock
+- block miningLoot value
