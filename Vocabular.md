@@ -7,7 +7,6 @@ Borrowed from Bitcoins and NXT heavily
 - transfer transaction, dataBlob transaction (dataBlob+expiration time)
 - txBlock, blockChain
 - orfaned txBlocks
-- orfaned blockChain
 - blockPScore (block prediction score)
 - timeHash
 - merkleRoot
