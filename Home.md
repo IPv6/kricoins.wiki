@@ -56,3 +56,4 @@ If any of the signers change their mind, they can create a new non-locktime tran
 исходники:
 - java wallet https://www.github.com/bitcoinj/bitcoinj
 - javascript in java http://mail.openjdk.java.net/pipermail/nashorn-dev/2013-September/002010.html
+- nxt https://bitbucket.org/JeanLucPicard/nxt/src
