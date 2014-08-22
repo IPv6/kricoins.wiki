@@ -2,7 +2,8 @@ Borrowed from Bitcoins and NXT heavily
 
 - Wddr, redeemWddr, userWddr
 - brainWallet
-- unspent outputs
+- unspent outputs, tx
+- transfer transaction, dataBlob transaction (dataBlob+expiration time)
 - blockChain
 - orfaned blocks
 - orfaned blockChain
