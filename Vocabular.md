@@ -4,11 +4,10 @@ Borrowed from Bitcoins and NXT heavily
 - Wddr, redeemWddr, userWddr
 - brainWallet
 - Unspent Transaction Output (UTXO), tx-es
-- uncofirmed tx-es, utx
 - txHash 
 - transfer transaction, dataBlob transaction (dataBlob+expiration time)
 - txBlock, blockChain
-- orfaned txBlocks
+- orfaned txBlocks, uncofirmed tx-es, utx
 - blockPScore (block prediction score)
 - timeHash, nowTop
 - merkleRoot
