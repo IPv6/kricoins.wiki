@@ -2,7 +2,7 @@ Borrowed from Bitcoins and NXT heavily
 
 - Wddr, redeemWddr, userWddr
 - brainWallet
-- unspent outputs, tx
+- Unspent Transaction Output (UTXO), tx
 - transfer transaction, dataBlob transaction (dataBlob+expiration time)
 - blockChain
 - orfaned blocks
