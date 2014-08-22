@@ -5,8 +5,8 @@ Borrowed from Bitcoins and NXT heavily
 - brainWallet
 - Unspent Transaction Output (UTXO), tx
 - transfer transaction, dataBlob transaction (dataBlob+expiration time)
-- blockChain
-- orfaned blocks
+- txBlock, blockChain
+- orfaned txBlocks
 - orfaned blockChain
 - blockPScore (block prediction score)
 - timeHash
