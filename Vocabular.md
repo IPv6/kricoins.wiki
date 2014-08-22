@@ -12,5 +12,5 @@ Borrowed from Bitcoins and NXT heavily
 - timeHash
 - merkleRoot
 - miners, heavy miner, micro miner
-- mining, locked loot, lootLock
+- mining, locked loot, lootLockTime
 - block miningLoot value
