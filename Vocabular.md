@@ -8,7 +8,7 @@ Borrowed from Bitcoins and NXT heavily
 - blockChain
 - orfaned blocks
 - orfaned blockChain
-- blockPScore
+- blockPScore (block prediction score)
 - timeHash
 - merkleRoot
 - miners, heavy miner, micro miner
