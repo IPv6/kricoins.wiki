@@ -1,27 +1,43 @@
-Welcome to the kristallum wiki!
+Welcome to the Kristallum wiki!
+========
 
-Kristallum is the first crypto-currency coin based on proof-of-prediction scheme with infinite (but uniformly distributed over time and miners) emission
-short name of "Kristallum" is kricoins
+- First crypto-currency coin based on proof-of-prediction scheme with infinite stable emission (uniformly distributed over time and miners) and semi-automated mining (there is no need to run client/mining software all the time to gain loot)
 
-Written in Java, supports javascript scripting (including redeem scripts)
+- Short name of "Kristallum" is kricoins
+
+- Written in Java, supports javascript scripting (including redeem scripts)
 
 ***
-- proof-of-prediction. 
+- Uses unique "proof-of-prediction" scheme.
 - скрипт-адреса. при снятии дается полный b64-текст (Javascript). проверки дат, ключей, наличия текста на сайте по адресу
-- локтаймы должны включать хеш привязки ко времени
-- средний майн - 100+средняя комиссия блоков (сегодня-локпериод). комиссии сгорают. майнеры-скороспелки идут лесом, работа в долгую окупается
-- блоки привязываются к каждым 100сек (два нуля на конце стампа), привязка к timeHash
-- привязка ко времени позволяет дать гарантию равномерности эмиссии, гарантию что нельзя заранее посчитать суперблок и отложить
-- при чейнинге между блоками - учет blockPScore. длинную цепь трудней сгенерить "целиком", сложность растет линейно от количества блоков
-- при вычислении blockPScore используется timeHash, хэш предыдущего блока, адрес майнера, сумма майнинга
-- примерная гарантия что мощный майнер физически не может сделать полный перебор (завязан на свои адреса), у микро-майнеров всегда есть шанс
-- с транзакцией идет метадата с оплатой за "лишний" размер (комиссия за параметры размером выше нормы)
-- json-формат транзакций, в массиве по индексу, хешируется текстовое представление. обязательно версия, 
-- dataBlob, которые можно выкинуть из блокчейна спустя какое-то время. мессаги, и тп
+- локтаймы транзакции. должны включать хеш привязки ко времени
+- miningLoot - 100+половина комиссия блоков. лишние комиссии сгорают
+- Каждый блок привязывается к timeHash (каждые 100сек, патамучто два нуля на конце стампа)
+- при чейнинге между блоками - учет blockPScore.
+- при вычислении blockPScore используется timeHash, хэш предыдущего блока, адрес майнера, merkleRoot блока
+- данные с транзакцией всегда идут с оплатой за "лишний" размер (комиссия за параметры размером выше нормы)
+- json-формат транзакций, в массиве по индексу, хешируется текстовое представление. обязательно есть версия
+- в транзакции может быть dataBlob, которые можно выкинуть из блокчейна спустя какое-то время. мессаги, и тп, dataBlob можно передавать
 - brain wallet, как в NXT: login..password. пока в блокчейне нет транзакций - пароль не установлен, после первой транзакции вход под левым паролем запрещен
-- BigNumber для флоатов, без привязки к "железной" математике
+- используется BigNumber для флоатов, без привязки к "железной" математике
 
-- плюсы: невозможно "купить сеть". награда распределяется равномерно, уменьшает интерес - но снижает риск "захвата" сети. плюс любой может присоединиться
+***
+плюсы: 
+- невозможно "купить сеть". награда распределяется равномерно, уменьшает интерес - но снижает риск "захвата" сети. плюс любой может присоединиться в любой момент
+- длинную цепь трудней сгенерить "целиком", сложность растет линейно от количества блоков
+- привязка ко времени позволяет дать гарантию равномерности эмиссии, гарантию что нельзя заранее посчитать суперблок и отложить
+- мощность майнера выводится за рамки схемы. есть примерная гарантия что майнеру нет смысла делать полный перебор (сильно завязан на свои адреса), у микро-майнеров всегда есть шанс, плюс за них считает вся система
+
+***
+минусы:
+- зависимость от внешнего генератора (википедии). зависимость очень условная и википедия на этом будет зарабатывать
+- деанонимизация клиентов перед википедией/whitelist сайтами. очень условная, так как связать клиент и адрес трудно
+
+***
+исходники:
+- java wallet https://www.github.com/bitcoinj/bitcoinj
+- javascript in java http://mail.openjdk.java.net/pipermail/nashorn-dev/2013-September/002010.html
+- nxt https://bitbucket.org/JeanLucPicard/nxt/src
 
 ***
 биткоин:
@@ -54,7 +70,3 @@ If any of the signers change their mind, they can create a new non-locktime tran
 - mechanisms are in place to punish misbehaving peers who take up bandwidth and computing resources by sending false information. If a peer gets a banscore above the -banscore=<n> threshold, he will be banned for the number of seconds defined by -bantime=<n>, which is 86,400 by default (24 hours).
 - In case of a bug or attack, the Bitcoin Core developers provide a Bitcoin alert service with an RSS. These messages are aggressively broadcast using the alert message, being sent to each peer upon connect for the duration of the alert. These messages are signed by a specific ECDSA private key that only a small number of developers control.
 
-исходники:
-- java wallet https://www.github.com/bitcoinj/bitcoinj
-- javascript in java http://mail.openjdk.java.net/pipermail/nashorn-dev/2013-September/002010.html
-- nxt https://bitbucket.org/JeanLucPicard/nxt/src
