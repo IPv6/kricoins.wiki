@@ -1,16 +1,17 @@
 Welcome to the Kristallum wiki!
 ========
 
-- First crypto-currency coin based on proof-of-prediction scheme with infinite stable emission (uniformly distributed over time and miners) and semi-automated mining (there is no need to run client/mining software all the time to gain loot)
+- First crypto-currency coin based on proof-of-prediction scheme with infinite stable emission (uniformly distributed over time and miners)
 
 - Short name of "Kristallum" is kricoins
-
-- Written in Java, supports javascript scripting (including redeem scripts)
 
 - Uses unique "proof-of-prediction" scheme.
 
 - CPU/GPU powers almost completely eliminated from "equation"
 
+- Semi-automated mining, there is no need to run client/mining software all the time to gain loot. Miner have to make transactions to fit lootLock limitations though
+
+- Written in Java, supports javascript scripting (for redeem scripts)
 ***
 плюсы: 
 - невозможно "купить сеть". награда распределяется равномерно, уменьшает интерес - но снижает риск "захвата" сети. плюс любой может присоединиться в любой момент
