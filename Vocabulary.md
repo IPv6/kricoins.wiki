@@ -17,5 +17,6 @@ Borrowed from Bitcoins and NXT heavily
 - mining, locked loot, lootLockTime
 - block miningLoot value
 - timeHashResolution
-- whitelistedSite
+- clientWhitelistedSites
 - clientLowMode
+- clientTrustedPeers
