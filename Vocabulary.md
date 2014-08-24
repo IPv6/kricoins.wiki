@@ -4,7 +4,7 @@ Borrowed from Bitcoins and NXT heavily
 - Wddr, redeemWddr, userWddr
 - brainWallet
 - transfer transaction, dataBlob transaction (dataBlob+expiration time)
-- txId, blockId
+- txId, blockId, blobId
 - inputId (<txId>_i<num>), outputId (<txId>_o<num>)
 - txBlock, blockChain
 - orfaned txBlocks
