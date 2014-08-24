@@ -36,7 +36,6 @@ Welcome to the Kristallum wiki!
 - в транзакции может быть dataBlob, которые можно выкинуть из блокчейна спустя какое-то время. мессаги, и тп, dataBlob можно передавать
 - brain wallet, как в NXT: login..password. пока в блокчейне нет транзакций - пароль не установлен, после первой транзакции вход под левым паролем запрещен
 - используется BigNumber для флоатов, без привязки к "железной" математике
-- blob-транзакции передают блот от кого-то кому-то, владение. хэш блоба (кто владеет) можно проверять в redeemWddr. output-ы могут содержать или сумму или хеш? у блоба есть время жизни, после которого он МОЖЕТ (но не обязан) пропасть из блокчейна
 
 
 ***
@@ -75,4 +74,3 @@ If any of the signers change their mind, they can create a new non-locktime tran
 - In order to maintain a connection with a peer, nodes by default will send a message to peers before 30 minutes of inactivity. If 90 minutes pass without a message being received by a peer, the client will assume that connection has closed.
 - mechanisms are in place to punish misbehaving peers who take up bandwidth and computing resources by sending false information. If a peer gets a banscore above the -banscore=<n> threshold, he will be banned for the number of seconds defined by -bantime=<n>, which is 86,400 by default (24 hours).
 - In case of a bug or attack, the Bitcoin Core developers provide a Bitcoin alert service with an RSS. These messages are aggressively broadcast using the alert message, being sent to each peer upon connect for the duration of the alert. These messages are signed by a specific ECDSA private key that only a small number of developers control.
-
