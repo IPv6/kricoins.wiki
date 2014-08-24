@@ -15,7 +15,7 @@ Borrowed from Bitcoins and NXT heavily
 - merkleRoot
 - miners, heavy miner, micro miner, mining, locked loot
 - miningLoot
-- clientLowMode
+- clientSpvMode
 - clientTrustedPeers
 
 ***
