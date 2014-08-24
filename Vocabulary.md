@@ -20,5 +20,4 @@ Borrowed from Bitcoins and NXT heavily
 - clientLowMode
 - clientTrustedPeers
 
-- clientWhitelistedSites 
-Wikipedia, Facebook, Twitter, G+, Tumblr, эти сайты хорошо/предсказуемо умеют работать с безопасностью и другими факторами
+- clientWhitelistedSites: Wikipedia, Facebook, Twitter, G+, Tumblr, эти сайты хорошо/предсказуемо умеют работать с безопасностью и другими факторами
