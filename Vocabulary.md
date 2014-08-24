@@ -1,7 +1,7 @@
 Borrowed from Bitcoins and NXT heavily
 
 - 1 kri-cent = 0.01 kri, 1 kc (1 кц из Кин-Дза-Дзы)
-- Wddr, redeemWddr, userWddr
+- walletHash, redeemHash
 - brainWallet
 - dataBlob
 - txId, blockId, blobId
