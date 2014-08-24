@@ -11,7 +11,7 @@ Borrowed from Bitcoins and NXT heavily
 - Unspent Transaction Output (UTXO)
 - utx (uncofirmed tx)
 - blockPScore (block prediction score), blockNonce 
-- timeHash, thNowTop
+- timeHash, thNext, thNowTop
 - merkleRoot
 - miners, heavy miner, micro miner, mining, locked loot
 - miningLoot
