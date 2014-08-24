@@ -19,3 +19,4 @@ Borrowed from Bitcoins and NXT heavily
 - block miningLoot value
 - timeHashResolution
 - whitelistedSite
+- clientSilentMode
