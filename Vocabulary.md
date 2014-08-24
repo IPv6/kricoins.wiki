@@ -17,6 +17,8 @@ Borrowed from Bitcoins and NXT heavily
 - mining, locked loot, lootLockTime
 - block miningLoot value
 - timeHashResolution
-- clientWhitelistedSites
 - clientLowMode
 - clientTrustedPeers
+
+- clientWhitelistedSites 
+Wikipedia, Facebook, Twitter, G+, Tumblr, эти сайты хорошо/предсказуемо умеют работать с безопасностью и другими факторами
