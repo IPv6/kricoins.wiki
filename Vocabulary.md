@@ -6,11 +6,11 @@ Borrowed from Bitcoins and NXT heavily
 - dataBlob
 - txId, blockId, blobId
 - inputId (<txId>_i<num>), outputId (<txId>_o<num>)
-- txBlock, blockChain
+- blockShed, blockChain
 - txSpawner, txSignLock, txUStamp, txComission, txScript
 - blockPScore (block prediction score), blockNonce, blockComission, blockUStamp
 - merkleRoot
-- orfaned txBlocks
+- orfaned blockSheds
 - Unspent Transaction Output (UTXO)
 - utx (uncofirmed tx)
 - timeHash, thNext, thNowTop
