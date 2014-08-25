@@ -5,3 +5,4 @@
 - redeemWid скрипты проходят нормализацию, размером до 1000
 - намайненное нужно использовать в транзакции за отведенное время - lootLock
 - miningLoot на 1 timeHash = blockMinMine + blockComission
+- не больше 10 block proposals от других клиентов за timeHashResolution
