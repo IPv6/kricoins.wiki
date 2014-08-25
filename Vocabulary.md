@@ -7,12 +7,12 @@ Borrowed from Bitcoins and NXT heavily
 - txId, blockId, blobId
 - inputId (<txId>_i<num>), outputId (<txId>_o<num>)
 - txBlock, blockChain
-- txSpawner, txSignLock
+- txSpawner, txSignLock, txUStamp
+- blockPScore (block prediction score), blockNonce, blockComission, blockUStamp
+- merkleRoot
 - orfaned txBlocks
 - Unspent Transaction Output (UTXO)
 - utx (uncofirmed tx)
-- blockPScore (block prediction score), blockNonce, blockComission
-- merkleRoot
 - timeHash, thNext, thNowTop
 - mining, miners, heavy miner, micro miner, locked loot
 - miningLoot
