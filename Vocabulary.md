@@ -7,7 +7,7 @@ Borrowed from Bitcoins and NXT heavily
 - txId, blockId, blobId
 - inputId (<txId>_i<num>), outputId (<txId>_o<num>)
 - txBlock, blockChain
-- txSpawner
+- txSpawner, txSignLock
 - orfaned txBlocks
 - Unspent Transaction Output (UTXO)
 - utx (uncofirmed tx)
