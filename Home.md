@@ -11,7 +11,7 @@ Welcome to the Kristallum wiki!
 
 - Semi-automated mining, there is no need to run client/mining software all the time to gain loot. Miner have to make transactions to fit lootLock limitations though
 
-- Written in Java, supports javascript scripting (for redeem scripts)
+- Written in Java, supports javascript scripting (for redeem scripts), json in all interops
 
 ***
 плюсы: 
