@@ -72,3 +72,10 @@ If any of the signers change their mind, they can create a new non-locktime tran
 - In order to maintain a connection with a peer, nodes by default will send a message to peers before 30 minutes of inactivity. If 90 minutes pass without a message being received by a peer, the client will assume that connection has closed.
 - mechanisms are in place to punish misbehaving peers who take up bandwidth and computing resources by sending false information. If a peer gets a banscore above the -banscore=<n> threshold, he will be banned for the number of seconds defined by -bantime=<n>, which is 86,400 by default (24 hours).
 - In case of a bug or attack, the Bitcoin Core developers provide a Bitcoin alert service with an RSS. These messages are aggressively broadcast using the alert message, being sent to each peer upon connect for the duration of the alert. These messages are signed by a specific ECDSA private key that only a small number of developers control.
+
+сейчас:
+- 70000 транзакций/день 3023/час
+- 164,549 активных клиентов/день
+- блокчейн 26.71 GB
+- Terahashs/s 179133.91
+- Nodes all/active 48340 / 6524
