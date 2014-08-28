@@ -9,7 +9,7 @@ Welcome to the Kristallum wiki!
 
 - CPU/GPU powers almost completely eliminated from "equation"
 
-- Semi-automated mining, there is no need to run client/mining software all the time to gain loot. Miner have to make transactions to fit lootLock limitations though
+- Semi-automated mining, there is no need to run client/mining software all the time to gain loot. Miner have to fit some limitations though
 
 - Written in Java, supports javascript scripting (for redeem scripts), json in all interops
 
