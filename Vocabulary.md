@@ -5,7 +5,7 @@ Borrowed from Bitcoins and NXT heavily
 - brainWallet
 - dataBlob
 - txId, blockId, blobId
-- inputId (<txId>_i<num>), outputId (<txId>_o<num>), inputTag/outputTag
+- inputId (< txId >_i< num >), outputId (< txId >_o< num >), inputTag/outputTag
 - blockShed, blockChain, blockSpawner, txPins
 - txSpawner, txSignLock, txUStamp, txComission, txScript (nativeScript)
 - blockPScore (block prediction score), blockNonce, blockComission, blockUStamp
