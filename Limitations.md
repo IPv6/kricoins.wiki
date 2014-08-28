@@ -5,7 +5,7 @@
 - "разрешение" timeHash - timeHashResolution. два нуля на конце стампа это клево )
 - минимальная комиссия: limitTxMinComission
 - redeemWid скрипты проходят нормализацию, размером до limitMaxScriptSize
-- miningLoot на 1 timeHash = blockMinMine + blockComission
+- miningLoot на 1 timeHash. blockComission отдельно, уходит blockSigner
 - не больше 10 block proposals от других клиентов за timeHashResolution
 
 ***
