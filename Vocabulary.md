@@ -22,11 +22,11 @@ Borrowed from Bitcoins and NXT heavily
 ***
 Constants
 
-- miningLoot: limitTxPerBlock*0.5 = 200 kri
+- miningLoot: 100 kri
 - timeHashResolution: 300 сек (5 минут)
 - clientWhitelistedSites: Wikipedia, Facebook, Twitter, G+, Tumblr, эти сайты хорошо/предсказуемо умеют работать с безопасностью и другими факторами
 - clientUtxTolerance: 1 день, транзакции старше дня отбрасываются
 - limitTxMinComission: 1 kc (0.01 kri)
 - limitMaxScriptSize: 1000b
 - limitMaxTxSize: 1000b
-- limitTxPerBlock: 400
+- limitTxPerBlock: 150
