@@ -14,8 +14,8 @@ Borrowed from Bitcoins and NXT heavily
 - Unspent Transaction Output (UTXO)
 - utx (uncofirmed tx)
 - timeHash, thNext, thNowTop
-- mining, miners, heavy miner, micro miner, locked loot
-- miningLoot
+- mining, miners, heavyMiner, microMiner, evilMiner
+- miningLoot, mineProposal
 - clientSpvMode
 - clientTrustedPeers
 
@@ -26,6 +26,8 @@ Constants
 - timeHashResolution: 300 сек (5 минут)
 - clientWhitelistedSites: Wikipedia, Facebook, Twitter, G+, Tumblr, эти сайты хорошо/предсказуемо умеют работать с безопасностью и другими факторами
 - clientUtxTolerance: 1 день, транзакции старше дня отбрасываются
+- limitMineProposalValidity: 30 дней
+- limitMineProposalMinBalance: miningLoot for 300 дней/число майнеров, получивших его * 0,20
 - limitTxMinComission: 1 kc (0.01 kri)
 - limitMaxScriptSize: 1000b
 - limitMaxTxSize: 1000b
