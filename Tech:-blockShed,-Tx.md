@@ -29,7 +29,7 @@ blockShed
 - wId майнера имеет UTXO
 - blockId - хэш от merkleRoot, blockPScore, wId майнера, miningLoot и blockId предыдущего блока. Подбор должен инвалидить все последующие блоки
 - в хедере явно должен присутствовать miningLoot (раздельно майн и комиссии)
-- blockComission идет blockSpawner-у, отдельной транзакцией
+- blockComission идет blockSpawner-у, отдельной транзакцией. miningLoot идет майнеру, отдельной транзакцией
 - блок подписывается майнером
 
 ***
