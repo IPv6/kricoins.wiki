@@ -32,3 +32,4 @@ Constants
 - limitMaxScriptSize: 1000b
 - limitMaxTxSize: 1000b
 - limitTxPerBlock: 100
+- limitTxGcMinInterval: 30 дней
