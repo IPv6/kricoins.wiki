@@ -12,6 +12,7 @@
 
 ***
 "gc" nativeScript
+- майнер может собирать комиссию со старых UTXO, перекладывая их на самих себя не чаще 1 раз в limitTxGcMinInterval, включая незабранный miningLoot. критично для защиты блокчейна
 
 ***
 blockChain healthCheck
