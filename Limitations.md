@@ -7,7 +7,7 @@
 - redeemWid скрипты проходят нормализацию, размером до limitMaxScriptSize
 - miningLoot на 1 timeHash. blockComission отдельно, уходит blockSpawner
 - не больше 10 block proposals от других клиентов за timeHashResolution
-- ограничения для майнера: mineProposal в течении последних limitMineProposalValidity дней, баланс не ниже limitMineProposalMinBalance
+- ограничения для майнера: mineProposal в течении последних limitMineProposalValidity дней, баланс не ниже limitMineProposalMinBalance. чем больше майнеров - тем выше минимальный "залог" для майнинга
 
 ***
 Транзакционные. Ограничения на размеры и количество (биткоин сейчас - 700 транзакций/400Кб)
