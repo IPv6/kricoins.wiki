@@ -29,4 +29,4 @@ Constants
 - limitTxMinComission: 1 kc (0.01 kri)
 - limitMaxScriptSize: 1000b
 - limitMaxTxSize: 1000b
-- limitTxPerBlock: 150
+- limitTxPerBlock: 100
