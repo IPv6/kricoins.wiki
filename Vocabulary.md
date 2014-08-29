@@ -7,7 +7,7 @@ Borrowed from Bitcoins and NXT heavily
 - txId, blockId, blobId
 - inputId (< txId >_i< num >), outputId (< txId >_o< num >), inputTag/outputTag
 - blockShed, blockChain, blockSpawner, txPins
-- txSpawner, txSignLock, txUStamp, txComission, txScript (nativeScript)
+- txSpawner, txSignLock, txUStamp, txComission, txScript (nativeScript), txKriTotal
 - blockPScore (block prediction score), blockComission, blockUStamp
 - merkleRoot
 - orfaned blockSheds
