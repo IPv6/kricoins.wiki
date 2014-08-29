@@ -14,3 +14,4 @@ blockPScore/blockPScoreCompare
 - составной иерархический. первая часть - timeHash+wId майнера. вторая часть - timeHash+kriTotal+txPins в транзакциях
 - при наличии нескольких блоков - blockPScore складываются и дополнительно меняются на степень разнообразия wId в txPins
 - при сравнении блоков (на один timeHash) лучший тот, у кого blockPScore ***
+- txPins - к timeHash и хэшу предыдущего блока
