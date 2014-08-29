@@ -1,9 +1,7 @@
 Welcome to the Kristallum wiki!
 ========
 
-- First crypto-currency coin based on proof-of-prediction scheme with infinite stable emission (uniformly distributed over time and miners)
-
-- Short name of "Kristallum" is kricoins
+- First crypto-currency coin based on proof-of-prediction scheme with infinite stable emission, uniformly distributed over time and miners
 
 - Uses unique "proof-of-prediction" scheme.
 
@@ -11,7 +9,9 @@ Welcome to the Kristallum wiki!
 
 - Semi-automated mining, there is no need to run client/mining software all the time to gain loot. Miner have to fit some limitations though
 
-- Written in Java, supports javascript scripting (for redeem scripts), json in all interops
+- More security than bitcoin (bold claim :) )
+
+- Short name of "Kristallum" is kricoins
 
 ***
 плюсы: 
@@ -25,10 +25,14 @@ Welcome to the Kristallum wiki!
 - деанонимизация клиентов перед википедией/whitelist сайтами. очень условная, так как связать клиент и адрес трудно
 
 ***
+- Written in Java, supports javascript scripting (for redeem scripts), json in all interops
+
+***
+- в json все числа - хексами
+- внешние услуги: фактчекинг? amazon turkey?
 - локтаймы транзакции: желательное время включения в блок (мин и макс)
 - данные с транзакцией всегда идут с оплатой за "лишний" размер (комиссия за параметры размером выше нормы)
 - json-формат транзакций, в массиве по индексу, хешируется текстовое представление. обязательно есть версия
 - к аутпутам транзакции можно привязать dataBlob
 - brain wallet, как в NXT: login..password. пока в блокчейне нет транзакций - пароль не установлен, после первой транзакции вход под левым паролем запрещен
 - используется BigNumber для флоатов, без привязки к "железной" математике
-
