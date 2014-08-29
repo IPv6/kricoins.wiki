@@ -28,7 +28,7 @@ Constants
 - clientUtxTolerance: 1 день, транзакции старше дня отбрасываются
 - limitMineProposalValidity: 30 дней
 - limitMineProposalMinBalance: <число майнеров, получивших miningLoot за 300 дней>/300*miningLoot*0,30
-- limitTxMinComission: 1 kc (0.01 kri)
+- limitTxMinComission: 1 kc (0.01 kri) + 1kc за каждый байт свыше 500 
 - limitMaxScriptSize: 1000b
 - limitMaxTxSize: 1000b
 - limitTxPerBlock: 100
