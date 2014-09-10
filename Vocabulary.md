@@ -6,7 +6,7 @@ Borrowed from Bitcoins and NXT heavily
 - dataBlob
 - txId, blockId, blobId
 - inputId (< txId >_i< num >), outputId (< txId >_o< num >), inputTag/outputTag
-- blockShed, blockChain, blockSpawner, txPins
+- blockShed, blockChain, blockSpawner, blocksEntropy
 - txSpawner, txUStamp, txComission, txScript (nativeScript), txKriTotal
 - blockPScore (block prediction score), blockComission, blockUStamp
 - merkleRoot
