@@ -1,15 +1,16 @@
 Welcome to the Kristallum wiki!
+First crypto-currency coin based on proof-of-entropy scheme with infinite stable emission
 ========
 
-- First crypto-currency coin based on proof-of-prediction scheme with infinite stable emission, uniformly distributed over time and miners
-
-- Uses unique "proof-of-prediction" scheme.
-
-- CPU/GPU powers almost completely eliminated from "equation"
+- Uses unique "proof-of-entropy" scheme.
 
 - Semi-automated mining, there is no need to run client/mining software all the time to gain loot. Miner have to fit some limitations though
 
-- More security than bitcoin (bold claim :) )
+- Infinite stable emission, uniformly distributed over time and miners
+
+- CPU/GPU powers completely eliminated from "equation"
+
+- More secure than bitcoin ( based on different principles )
 
 - Short name of "Kristallum" is kricoins
 
@@ -17,7 +18,7 @@ Welcome to the Kristallum wiki!
 плюсы: 
 - награда за майнинг распределяется равномерно. любой может присоединиться в любой момент. у микро-майнеров всегда есть шанс, плюс за них считает вся система. Майнеры "защищены" от подкруток вперед всех
 - привязка ко времени позволяет дать гарантию равномерности эмиссии, гарантию что нельзя заранее просчитать блокчейн и др
-- мощность майнера выводится за рамки схемы. есть примерная оценка стоимости "взлома" сети, в зависимости от ее мощности, операции ниже этой оценки безопасны (выше - достаточно безопасны, потому что кроме экономики включаются и вопросы сложности)
+- мощность майнера выводится за рамки схемы. есть примерная оценка стоимости "взлома" сети, в зависимости от ее мощности, операции ниже этой оценки безопасны (выше - достаточно безопасны)
 
 ***
 минусы:
