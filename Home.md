@@ -1,6 +1,6 @@
 Welcome to the Kristallum wiki!
-First crypto-currency coin based on proof-of-entropy scheme with infinite stable emission
 ========
+First crypto-currency coin based on proof-of-entropy scheme with infinite stable emission
 
 - Uses unique "proof-of-entropy" scheme.
 
