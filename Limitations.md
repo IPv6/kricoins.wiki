@@ -3,7 +3,7 @@
 ***
 Общие
 - "разрешение" timeHash - timeHashResolution. два нуля на конце стампа это клево )
-- минимальная комиссия: limitTxMinComission
+- минимальная комиссия: limitTxMinComission, растет от "старости" используемого UTXO
 - redeemWid скрипты проходят нормализацию, размером до limitMaxScriptSize
 - miningLoot на 1 timeHash. blockComission отдельно, уходит blockSpawner
 - ограничения для майнера: mineProposal в течении последних limitMineProposalValidity дней, баланс не ниже limitMineProposalMinBalance. чем больше майнеров - тем выше минимальный "залог" для майнинга
