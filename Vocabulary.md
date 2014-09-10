@@ -27,7 +27,7 @@ Constants
 - clientWhitelistedSites: Wikipedia, Facebook, Twitter, G+, Tumblr, эти сайты хорошо/предсказуемо умеют работать с безопасностью и другими факторами
 - limitMineProposalValidity: 30 дней
 - limitMineProposalMinBalance: <число майнеров, получивших miningLoot за 300 дней>/300*miningLoot*0,30
-- limitTxMinComission: 1 kc (0.01 kri) + 1kc за каждый байт свыше 500 
+- limitTxMinComission: 1 kc (0.01 kri) + 1kc за каждый байт свыше 500 + 1kc за каждый полный limitTxGcMinInterval по UTXO
 - limitMaxScriptSize: 1000b
 - limitMaxTxSize: 1000b
 - limitTxPerBlock: 100
